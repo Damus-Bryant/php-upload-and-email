@@ -1,0 +1,4 @@
+# basic security headers and disable directory listing at root
+Options -Indexes
+Header always set X-Content-Type-Options "nosniff"
+Header always set X-Frame-Options "DENY"

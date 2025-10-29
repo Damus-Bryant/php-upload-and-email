@@ -1,0 +1,46 @@
+body{
+    font-family:Segoe UI, Roboto, Arial, sans-serif; 
+    margin:2rem;
+}
+
+.card{
+    border:1px solid #ddd;
+    border-radius: 15px;
+    padding:1rem 1.5rem;
+    margin-bottom:1.5rem;
+    background-color: #FEEBE7;
+    
+}
+.ok{
+    color:#0a7a0a;
+}
+.err{
+    color: #a10;
+}
+
+label{
+    display:block;
+    margin-top:0.75rem;
+}
+
+input[type='file'],
+input[type='text'],
+input[type='email'],
+textarea{
+    width: 100%;
+    padding:0.5rem
+}
+button{
+    margin-top:1rem;
+    padding:0.6rem 1rem;
+    border-radius: 10px;
+    cursor: pointer;
+}
+small{
+    color:#555;
+}
+code{
+    background:#f4f4f4;
+    padding:0.1rem 0.3rem;
+    border-radius: 4px;
+}
